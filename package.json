@@ -1,0 +1,37 @@
+{
+  "name": "lc-demos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LangChain JS agents 概念 demo。参见 README.md。",
+  "scripts": {
+    "01:model":      "tsx 01-model.ts run",
+    "01:model:all": "tsx 01-model.ts run run --all",
+    "01:deepseek":  "tsx 01-model.ts run deepseek",
+    "01:minimax":   "tsx 01-model.ts run minimax",
+    "01:chat":      "tsx 01-model.ts run",
+    "02:chat":      "tsx 02-tools.ts run",
+    "03:chat":      "tsx 03-memory.ts run",
+    "04:chat":      "tsx 04-context.ts run",
+    "05:chat":      "tsx 05-subagents.ts run",
+    "06:chat":      "tsx 06-skills.ts run",
+    "07:chat":      "tsx 07-system-prompt.ts run",
+    "type-check":    "tsc --noEmit"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/openai": "^0.5.0",
+    "@langchain/anthropic": "^0.3.0",
+    "@langchain/ollama": "^0.2.0",
+    "@langchain/langgraph": "^0.3.0",
+    "zod": "^3.23.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "@types/express": "^5.0.0",
+    "dotenv": "^17.4.2"
+  }
+}
